@@ -1,0 +1,14 @@
+<!doctype html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Fernwell (demo page, fictional product)</title><style>
+@font-face{font-family:F;src:url(../assets/fonts/plus-jakarta-sans-latin-700-normal.woff2)}
+*{box-sizing:border-box;margin:0}body{font:15px F,sans-serif;background:#eef1ea;color:#121512;padding:24px}
+.c{width:342px;background:#fbfcf8;border-radius:20px;padding:20px;margin-bottom:40px}h2{font-size:15px;margin-bottom:12px}h2:not(:first-child){margin-top:20px}
+.g{display:grid;grid-template-columns:repeat(3,1fr);gap:10px}.g button{font:14px F;height:76px;border:1.5px solid #dde2d8;border-radius:16px;background:#fff;color:#121512}.g button b{display:block;font-size:22px}
+.g button[aria-pressed=true]{border-color:#12824c;background:#e3f3ea;color:#0c6338}.go{width:100%;height:50px;margin-top:20px;border:0;border-radius:25px;background:#12824c;color:#fff;font:15px F}
+.n{font-size:96px;line-height:100px;letter-spacing:-6px;color:#12824c;width:66px}.r{display:flex;align-items:end;gap:6px;color:#667}.d{display:grid;grid-template-columns:repeat(7,1fr);gap:6px;margin-top:20px}.d span{height:52px;border-radius:14px;background:#eef1ea;text-align:center;line-height:52px;color:#889}.d .on{background:#12824c;color:#fff}
+.k{background:#151a16;color:#fff}.k p{color:#8f9a91;font-size:13px;margin-bottom:4px}.t{display:flex;justify-content:space-between;align-items:center}.k button{width:64px;height:64px;border-radius:32px;border:2px solid #3b463d;background:none;color:#fff;font-size:26px}.k.ok button{background:#12824c;border-color:#12824c}
+</style></head><body>
+<div class="c" id="form"><h2>Your plant</h2><div class="g" id="plants"><button><b>🌿</b>Fern</button><button><b>🪴</b>Monstera</button><button><b>🌵</b>Cactus</button></div>
+<h2>Light</h2><div class="g" id="light"><button><b>☁</b>Low</button><button><b>⛅</b>Medium</button><button><b>☀</b>Bright</button></div><button class="go">Make my schedule</button></div>
+<div class="c" id="plan"><h2>Water every</h2><div class="r"><div class="n">5</div><span>days</span></div><div class="d"><span class="on">M</span><span>T</span><span>W</span><span>T</span><span>F</span><span class="on">S</span><span>S</span></div></div>
+<div class="c k" id="task"><div class="t"><div><p>Today</p><h2 style="margin:0">Water the Monstera</h2></div><button>✓</button></div></div>
+<script>for(const g of document.querySelectorAll('.g'))g.onclick=e=>{const b=e.target.closest('button');if(b)for(const x of g.children)x.setAttribute('aria-pressed',x===b)};task.querySelector('button').onclick=()=>task.classList.add('ok')</script></body></html>

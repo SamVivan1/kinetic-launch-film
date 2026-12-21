@@ -1,0 +1,9 @@
+[
+  {"id": "hook", "text": "You just bought a plant."},
+  {"id": "ask", "text": "So when do you water it?"},
+  {"id": "brand", "text": "Meet Fernwell."},
+  {"id": "add", "text": "Pick your plant. Set the light."},
+  {"id": "plan", "text": "Your schedule appears right away. Water every five days."},
+  {"id": "tap", "text": "Watered? One tap, and you're done."},
+  {"id": "end", "text": "Fernwell. Keep it alive."}
+]

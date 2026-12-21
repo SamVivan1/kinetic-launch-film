@@ -1,0 +1,10 @@
+__pycache__/
+renders/
+node_modules/
+template/index.html
+template/assets/ui/
+template/assets/voice/
+template/assets/audio/
+template/assets/video/
+*.wav
+.env*
